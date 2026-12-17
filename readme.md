@@ -16,6 +16,8 @@ A massive thanks to `mafemergency` for even making this possible. The below read
 
 | windows  | linux    |
 | -------- | -------- |
+| 516.1691 | 516.1691 |
+| 516.1690 | 516.1690 |
 | 516.1689 | 516.1689 |
 | 516.1688 | 516.1688 |
 | 516.1687 | 516.1687 |
